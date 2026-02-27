@@ -1,0 +1,67 @@
+# Adaptive Assessment Online System
+
+## 📌 Project Overview
+Adaptive Assessment Online is an intelligent web-based examination system that dynamically adjusts the difficulty level of questions based on the user's performance. The system aims to provide a personalized assessment experience by analyzing answers in real-time and selecting appropriate next questions accordingly.
+
+This platform improves evaluation accuracy, reduces exam time, and enhances user engagement through adaptive testing techniques.
+
+---
+
+## 🎯 Objectives
+- To develop a smart online examination platform.
+- To adjust question difficulty automatically based on student performance.
+- To provide instant results and performance analysis.
+- To reduce manual evaluation efforts.
+
+---
+
+## ⚙️ Features
+- 👤 User Registration & Login
+- 📝 Adaptive Question Generation
+- 📊 Real-time Performance Tracking
+- 📈 Score Calculation & Result Display
+- 🔐 Secure Authentication System
+- 📚 Question Bank Management (Admin)
+
+---
+
+## 🛠️ Technologies Used
+- Frontend: HTML, CSS, JavaScript
+- Backend: Python / Java / PHP (mention what you used)
+- Database: MySQL / SQLite
+- Framework (if any): Django / Flask / Spring Boot
+
+---
+
+## 🧠 How Adaptive Assessment Works
+1. The test begins with a medium-level question.
+2. If the user answers correctly, the system increases the difficulty level.
+3. If the user answers incorrectly, the system decreases the difficulty level.
+4. This process continues until the assessment ends.
+5. Final score and performance analysis are displayed.
+
+---
+
+## 🚀 Advantages
+- Personalized testing experience
+- More accurate skill evaluation
+- Time-efficient examination process
+- Better learning insights
+
+---
+
+## 🔮 Future Enhancements
+- AI-based difficulty prediction
+- Detailed analytics dashboard
+- Mobile application integration
+- Cloud-based deployment
+
+---
+
+## 📷 Screenshots
+(Add screenshots of your project here)
+
+---
+
+## 👩‍💻 Author
+Tejaswini Yenumula
